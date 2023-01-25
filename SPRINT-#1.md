@@ -4,4 +4,4 @@
 - Discussion Topics:
 > - Features: Different modes of payment
 > - Introduction of the best deals tab in the app
-> - Different Types of Users: Restaurants, Customer Support, Consumer
+> - Different Types of Users: Restaurants, Customer Service, Consumer
