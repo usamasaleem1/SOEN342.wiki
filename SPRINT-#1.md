@@ -12,11 +12,15 @@ Introductory Discussion about the project
 
 ## Discussion points
 
-### Features agreed on: Different modes of payment
+### Features agreed on: 
 
-- The application could support its own type of in-app currency.
+- Including different modes of payment: The application could support its own type of in-app currency.
 - Discount points could be given to employees, restaurants, and loyal customers.
 - Optimizing the in-app filter by providing various options such as distance, price, and more. 
+
+### Features disagreed on: 
+
+- Inclusion of a chatbot to interact directly with the restaurants
 
 
 ### Introduction of the best deals tab in the app
