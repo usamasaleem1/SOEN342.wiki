@@ -1,7 +1,29 @@
 # Meeting #1 [Date: 24-01-2023] 
-- Introductory Discussion about the project
-- Task assignment amongst team members
-- Discussion Topics:
-> - Features: Different modes of payment
-> - Introduction of the best deals tab in the app
-> - Different Types of Users: Restaurants, Customer Service, Consumer
+
+Introductory Discussion about the project
+
+## Task assignment amongst team members
+
+- Usama Saleem: first draft of the document, abstract, conclusion
+- Gulnoor Kaur: list of features (document and readme), meeting minutes
+- Carter Stroeder: list of features (document and readme)
+- Dannick Bujold-Senss: requirements elicitation, comparative study
+- Hadrien Ovize: requirements elicitation, comparative study
+
+## Discussion points
+
+### Features: Different modes of payment
+
+The application could support its own type of in-app currency.
+
+Discount points could be given to employees, restaurants, and loyal customers.
+
+### Introduction of the best deals tab in the app
+
+A distinguishing feature over the competitors (see comparative study) would be a section of the app to list the best deals for a certain type of meals. This section would list, for a requested kind of pizza, the available restaurants in the area, comparing the price, user reviews, etc.
+
+### Different types of users
+
+- Restaurants: create the menus, prepare the meals, advertise their business
+- Customer service: could be hired as contractual or independent employees, first level of issues filed could be handled by a chat bot
+- Consumer: orders the meals, most represented type of user of the application, seeks assistance to customer service
